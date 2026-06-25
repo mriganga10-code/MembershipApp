@@ -1,0 +1,55 @@
+catalog:
+  plans:
+    - planType: MONTHLY
+      durationDays: 30
+      price: 199.00
+    - planType: QUARTERLY
+      durationDays: 90
+      price: 499.00
+    - planType: YEARLY
+      durationDays: 365
+      price: 1799.00
+
+  tiers:
+    - tierLevel: SILVER
+      name: "Silver"
+      rank: 1
+      criteria: []
+    - tierLevel: GOLD
+      name: "Gold"
+      rank: 2
+      criteria:
+        - criteriaType: MIN_ORDERS
+          thresholdValue: "5"
+        - criteriaType: MIN_MONTHLY_SPEND
+          thresholdValue: "10000"
+    - tierLevel: PLATINUM
+      name: "Platinum"
+      rank: 3
+      criteria:
+        - criteriaType: MIN_ORDERS
+          thresholdValue: "15"
+        - criteriaType: MIN_MONTHLY_SPEND
+          thresholdValue: "50000"
+        - criteriaType: COHORT
+          thresholdValue: "PREMIUM"
+
+  pricing:
+    - planType: MONTHLY
+      tierLevel: GOLD
+      price: 299.00
+    - planType: MONTHLY
+      tierLevel: PLATINUM
+      price: 399.00
+    - planType: QUARTERLY
+      tierLevel: GOLD
+      price: 799.00
+    - planType: QUARTERLY
+      tierLevel: PLATINUM
+      price: 1099.00
+    - planType: YEARLY
+      tierLevel: GOLD
+      price: 2499.00
+    - planType: YEARLY
+      tierLevel: PLATINUM
+      price: 3499.00
